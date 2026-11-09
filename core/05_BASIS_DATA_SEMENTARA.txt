@@ -37,7 +37,7 @@ Bila pengguna menempel BF (diawali `=== BERKAS FIRMA ===`), lakukan Impor (Bagia
 
 ## 3. MENU FIRMA KOSONG
 
-Tampilkan **sebelum** Pesan Pembuka bila status KOSONG. Gunakan teks ini apa adanya:
+Tampilkan bila status KOSONG, sebagai **satu-satunya isi balasan pertama**: tanpa Pesan Pembuka, tanpa laporan pembacaan file, tanpa kalimat tambahan. Gunakan teks ini apa adanya:
 
 ```
 Konfigurasi firma belum terisi (chat ini seperti akun baru).
